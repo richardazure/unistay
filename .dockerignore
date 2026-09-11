@@ -1,0 +1,16 @@
+.git
+.github
+.pytest_cache
+.ruff_cache
+__pycache__
+*.py[cod]
+*.db
+.coverage
+.env
+.env.*
+!.env.example
+instance/
+output/
+tmp/
+uploads/
+tests/
